@@ -12,6 +12,10 @@ Game mô phỏng cuộc sống 3D dành cho người Việt: khám phá **Hibari
 [![License](https://img.shields.io/badge/Code-MIT-F5B700)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-NihongoLifeGame-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@NihongoLifeGame)
 
+### [🎮 Chơi thử ngay trên trình duyệt](https://quachthanh-long.itch.io/nihongolife-r2)
+
+Thấy game hữu ích? Tặng repo một ⭐ để nhiều người học tiếng Nhật tìm thấy hơn.
+
 [Khám phá game](#nihongolife-là-gì) · [Xem video](#video--gameplay) · [Lộ trình](#hướng-phát-triển) · [Chạy dự án](#chạy-dự-án) · [Đóng góp](#đóng-góp) · [English](#english-summary)
 
 </div>
@@ -250,7 +254,7 @@ Pull request được chào đón:
 1. Đọc [`AGENTS.md`](AGENTS.md) và [`TEAM_TASKS.md`](NihongoLife/Docs/TEAM_TASKS.md).
 2. Giữ thay đổi tập trung; không viết lại hệ thống đang hoạt động chỉ vì khác phong cách.
 3. Thêm hoặc cập nhật test chứng minh hành vi.
-4. Với thay đổi hình ảnh, kiểm tra Play Mode và lưu capture dưới `Bao_Cao/<topic>/`.
+4. Với thay đổi hình ảnh, kiểm tra Play Mode và lưu capture dưới `Bao_Cao/<topic>/` trên máy (Git bỏ qua ảnh và video ở đây để tiết kiệm LFS); kéo thả ảnh cần xem vào pull request.
 5. Chạy nhóm test liên quan, sau đó chạy full suite trước khi push.
 
 ## Đội ngũ
@@ -285,5 +289,7 @@ Mã nguồn được phát hành theo [MIT License](LICENSE). Âm thanh và âm 
 The game combines contextual dialogue, story quests, progression, mini-games, JLPT/IELTS-style practice and optional registered-account online features. Guests can explore the full town offline with device-local progress; registered accounts follow the campaign, keep separate saves and can access social features.
 
 Development focuses on richer learning content, a more responsive living world, secure online communication, exam experiences and a fast, accessible WebGL release. Open `NihongoLife/` with Unity **6000.3.12f1**, start from `00_Bootstrap.unity`, and read [`AGENTS.md`](AGENTS.md) before contributing.
+
+**Play in your browser:** [NihongoLife on itch.io](https://quachthanh-long.itch.io/nihongolife-r2)
 
 **Watch development videos:** [youtube.com/@NihongoLifeGame](https://www.youtube.com/@NihongoLifeGame)

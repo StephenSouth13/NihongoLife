@@ -89,7 +89,7 @@ guards it. Keep code that works — fix what is wrong, do not rewrite a working 
 - Unity can open the project once: batch runs fail while the Editor is open. Close it, then: `Unity -batchmode -projectPath <project> -runTests -testPlatform PlayMode|EditMode -testFilter "A|B" -testResults <xml> -logFile <log>`. Put logs on drive D (C: is full).
 - `PlayModeSaveGuard` protects the real save and sets test defaults: `LocationUnlocks.Bypass = true`, `StoryDirector.Bypass = true`, `PlayerSessionService.PersistGuest = false`, `PlayerSessionService.GuestFullAccess = false`. A test that checks gates turns the bypass off and restores it in `finally` / `TearDown`.
 - Known external / flaky: `IeltsProductivePlayModeTests` real-AI cases (network), `WeatherCameraPlayerPlayModeTests` rain recovery, occasionally `SpeakingLive` / `MidoriIsland` (re-run alone).
-- Prove visual work with captures under `Bao_Cao/<topic>/` and look at them before reporting.
+- Prove visual work with captures under `Bao_Cao/<topic>/` and look at them before reporting. Git ignores media there to save LFS quota; commit one only on purpose with `git add -f`.
 
 ## Teamwork
 
